@@ -1,1 +1,9 @@
-![cartoon_tec](https://github.com/user-attachments/assets/2848cfd8-2f5e-4133-9799-8202092f4ab1)
+# Bem vindo, sou o César.
+
+💼 Cientista de Dados
+
+## 🔧 Tecnologias
+- Python | Pandas | PySpark
+- SQL | PostgreSQL | Elasticsearch
+- Apache Superset | Kibana 
+- Git | Docker 
