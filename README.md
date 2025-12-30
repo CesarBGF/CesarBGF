@@ -1,4 +1,4 @@
-# Bem vindo, sou o César.
+# Olá, sou o César.
 
 💼 Cientista de Dados
 
